@@ -1,3 +1,11 @@
+- Maintenance of the following web applications:
+  - ClubDash
+  - OUCampus
+  - Ticket Service
+  - Help Desk
+  - Parking Appeals
+  - ATM Fees
+  - SPC Survey
 - Immediately after Speech Night, contact web services with a list of candidates and their desired positions so the election can be set up
 
 ***
