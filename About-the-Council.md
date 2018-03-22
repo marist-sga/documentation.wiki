@@ -2,7 +2,7 @@
 
 The Information Technology Council is organized into distinct roles so that each member of the team knows what their responsibilities are.
 
-<img height="600px" src="/images/IT Council Structure.png" alt="IT Council Structure">
+[[images/IT Council Structure.png]]
 
 # Mentors
 
