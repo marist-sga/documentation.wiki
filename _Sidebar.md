@@ -1,5 +1,5 @@
-* [[Home]]
-    - [[About the Council]]
+* [[IT Council]]
+    - [[About]]
     - [[User Stories]]
     - [[Architecture]]
     - [[Meetings]]
