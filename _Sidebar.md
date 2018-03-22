@@ -26,6 +26,8 @@
     - [[ClubDash]]
     - [[Club Websites]]
     - [[Elections]]
+    - [[Managing Access]]
+* Making Changes
 * Infrastructure
     - [[Production]]
     - [[Staging]]
