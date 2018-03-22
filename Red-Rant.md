@@ -1,0 +1,1 @@
+Red Rant is a complaint management system. Released in S2018 this allows students to “complain effectively”. As of now there is not anyone who works on the admin side of the application.
