@@ -5,7 +5,6 @@
     - [[Meetings]]
 * Developers
     - [[Pull Request Template]]
-    - [[Testing on the Server]]
     - [[Laravel Conventions]]
     - [[Workflow with Git]]
     - [[Developer Guide]]
