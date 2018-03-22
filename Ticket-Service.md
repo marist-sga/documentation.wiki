@@ -1,0 +1,1 @@
+Ticket Service is what Student Activities uses to sell their tickets. So any broadway show, concert, shuttle trip, etc uses this application to keep track of all their sales. This application was recently converted from Laravel 4.2 to 5.5.
