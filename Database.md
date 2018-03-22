@@ -1,0 +1,7 @@
+To get into the database you'll need to get the username and password from CommonKey. 
+
+The url will differ depending on which environment you are in. (sga.dev.it.marist.edu or sga.marist.edu) we usually don't make changes on sga.staging.it.marist.edu because that is the same as sga.marist.edu. 
+
+1. Go to `sga.marist.edu/mysqladmin` or `sga.dev.it.marist.edu/mysqladmin`
+2. Enter in the credentials you got from common key
+3. Then you're in!
