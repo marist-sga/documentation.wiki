@@ -24,8 +24,8 @@
     - [[Club Websites]]
     - [[SGA Website]]
     - [[Elections]]
-    - [[Red Rant]]
     - [[ClubDash]]
+    - [[Red Rant]]
 * Making Changes
 * Infrastructure
     - [[Server Guide]]
