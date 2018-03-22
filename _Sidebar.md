@@ -18,14 +18,14 @@
 * Designers
     - [[Designer Guide]]
 * Web Applications
-    - [[SGA Website]]
-    - [[Parking Appeals]]
-    - [[Red Rant]]
-    - [[Ticket Service]]
-    - [[ClubDash]]
-    - [[Club Websites]]
-    - [[Elections]]
     - [[Managing Access]]
+    - [[Parking Appeals]]
+    - [[Ticket Service]]
+    - [[Club Websites]]
+    - [[SGA Website]]
+    - [[Elections]]
+    - [[Red Rant]]
+    - [[ClubDash]]
 * Making Changes
 * Infrastructure
     - [[Server Guide]]
