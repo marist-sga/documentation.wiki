@@ -1,6 +1,6 @@
 # Structure
 
-The Information Technology Council is organized into distinct roles so that each member of the team knows what their responsibilities are.
+The Information Technology Council is organized into distinct roles so that each member of the team knows what their responsibilities are. This is loosely based off of the [official document](https://docs.google.com/document/d/1mgbr_mx_aelGjZu3nimNUu0UCqMXAHKQWyfN6NW16lA/edit).
 
 [[images/IT Council Structure.png]]
 
@@ -16,9 +16,6 @@ Chief Information Officer
 ## Deputy Chief Information Officer
 - Assists CIO in operations
 
-## Director of IT Council
-- Assists DCIO in operations
-
 # Web Technologies
 
 ## Lead Developer
@@ -32,10 +29,10 @@ Chief Information Officer
 - Work directly on the website
 - Document using comments thoroughly
 
-## DBA
-Database Administrator
-- Manages the database
+## DevOps Lead
+- Manages the database and Servers
 - Works with developers to store information
+- Controls server access
 
 ## Web Designers
 - Advise developers on design practices
@@ -47,12 +44,4 @@ Quality Assurance Tester
 - Drafts bug reports for developers to fix
 - Provides user feedback on user experience
 
-# Club Technologies
-
-## Manager of CollegiateLink
-- Manages CollegiateLink
-
-# Help Desk
-
-## Lead Technologist
-- Communicates with students on IT issues around campus
+Check out the policies and procedures in the [official document](https://docs.google.com/document/d/1mgbr_mx_aelGjZu3nimNUu0UCqMXAHKQWyfN6NW16lA/edit).
