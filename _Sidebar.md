@@ -31,9 +31,9 @@
     - [[Server Guide]]
     - [[Database]]
 * Resources
-    - [[Internal]]
-    - [[External]]
+    - [[Internal Resources]]
+    - [[External Resources]]
 * Key Contacts
-    - [[Internal]]
-    - [[External]]
+    - [[Internal Contacts]]
+    - [[External Contacts]]
 * Future Plans
