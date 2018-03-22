@@ -18,3 +18,22 @@
     - [jQuery](https://jquery.com/)
 * Designers
     - [[Designer Guide]]
+* Web Applications
+    - [[SGA Website]]
+    - [[Parking Appeals]]
+    - [[Red Rant]]
+    - [[Ticket Service]]
+    - [[ClubDash]]
+    - [[Club Websites]]
+    - [[Elections]]
+* Infrastructure
+    - [[Production]]
+    - [[Staging]]
+    - [[Development]]
+* Resources
+    - [[Internal]]
+    - [[External]]
+* Key Contacts
+    - [[Internal]]
+    - [[External]]
+* Future Plans
