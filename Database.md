@@ -5,3 +5,9 @@ The url will differ depending on which environment you are in. (sga.dev.it.maris
 1. Go to `sga.marist.edu/mysqladmin` or `sga.dev.it.marist.edu/mysqladmin`
 2. Enter in the credentials you got from common key
 3. Then you're in!
+
+Additionally you can get into the database through the command line.
+
+1. SSH onto the server (see [[Server Guide]])
+2. Get into the DB
+> `mysql -u USERNAME -p` and enter in the password
