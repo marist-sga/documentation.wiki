@@ -1,32 +1,22 @@
 # Overview
 
-Meetings allow the council to chat with one another about the status of the website, as well as any other projects going on.
+Meetings allow the council to chat with one another about the status of the web applications, as well as any other projects going on. Additionally it allows for the council to come together and collaborate on certain projects, bugs, and features. 
 
-Time | TBD
+## Sundays Are For The Code SAFTC
+
+Time | 1:45-2:00, HC 0018, every other Sunday
 -----|-------
+
+SAFTC is the IT Councils general meeting. During the meeting we'll spend time working on our 1+1s.
+
+### 1+1s
+1+1 means do one thing here and do another one thing at home before the next meeting. The one thing could be a bug fix, a feature, anything. We'll go over our previous and future 1+1s during the first 15 minutes of the meeting.  
 
 **NOTE:** All members of the IT Council are expected to attend the meetings. Please talk to one of the executive members if you have a conflict.
 
 ## Google Drive - Agenda, Minutes
 
 The IT Council uses [Google Drive](https://drive.google.com/open?id=0ByTG_giuY5rzTmtEUmVVLTZLODA) to store Agendas, Minutes, and Hiring Information. Please request access if you do not have it already.
-
-### Agenda
-
-The Manager of Web Services creates the agenda before each meeting on Saturday morning. The skeleton of the document is:
-
-Section Name | What kind of points should be in here?
---|--
-Closed Issues within Sprint | Links to all the closed issue in sprint
-Current Issues | Links to all open issues in sprint
-Future Issues | Links to relevant future issues outside of sprint
-Issue Creation | Ideas for new issues or features
-Process Evaluation and Revision | Ideas about the current management/meeting process (how the meeting should be run)
-Open Floor | Other ideas not in any of the other categories
-Announcements | Upcoming events relating to the council (hackathons, etc)
-Review | Nothing. This is to remind the council to review all the actionable items that specific members must complete, as well as due dates for those items.
-
-If you have any ideas or points, please include them in the appropriate section.
 
 ### Minutes
 
