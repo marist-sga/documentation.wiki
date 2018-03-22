@@ -9,7 +9,6 @@
     - [[Workflow with Git]]
     - [[Developer Guide]]
     - [Chrome Tools](https://developer.chrome.com/devtools)
-    - [[Server Guide]]
     - [[Setup Guide]]
     - [[Style Guide]]
     - [K Account](http://foxweb.marist.edu/)
@@ -29,10 +28,8 @@
     - [[Managing Access]]
 * Making Changes
 * Infrastructure
+    - [[Server Guide]]
     - [[Database]]
-    - [[Production]]
-    - [[Staging]]
-    - [[Development]]
 * Resources
     - [[Internal]]
     - [[External]]
