@@ -37,3 +37,11 @@
     - [[Internal Contacts]]
     - [[External Contacts]]
 * Future Plans
+    - [[SGA Website Improvements]]
+    - [[ClubDash Improvements]]
+    - [[CollegiateLink]]
+    - [[Club Websites]]
+    - [[Elections]]
+    - [[Cleanup]]
+    - [[API]]
+   
