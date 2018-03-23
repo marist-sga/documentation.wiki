@@ -1,4 +1,4 @@
-Managing access for the [[SGA Website]] is fairly simple. You'll need to get into the database. Depending on which environment you are doing this in the url will change.
+Managing access for the [[SGA Website]] is fairly simple. You'll need to get into the database. Depending on which environment you are doing this in the url will differ.
 
 Learn how to get into the [[Database]] if you haven't already.
 
