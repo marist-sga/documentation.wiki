@@ -3,6 +3,7 @@
     - [[User Stories]]
     - [[Architecture]]
     - [[Meetings]]
+* [[Words of Wisdom]]
 * Developers
     - [[Pull Request Template]]
     - [[Laravel Conventions]]
