@@ -35,3 +35,39 @@ Additionally you can allow them to edit the source code. Only do this if they re
 
 ### Modifying/deleting webmasters
 Click on the “Setup” tab, then “Users”. You can edit or delete each row/user.
+
+### Creating a club
+First, ensure that the webmaster user exists (see the Add an officer section). Then, go through the following steps to create a new Group:
+1. Click on the “Setup” tab, then “Group”, then “New Group” 
+2. Enter the name of the club
+3. Add the members of the club from the list on the left
+4. Click “Submit”
+Next, create a Section of the “site”
+1. Click on the “Content” tab, then “Pages”
+2. Click on the “New” button in the topright corner
+3. Fill out the club information. See the notes on the right side for formatting information
+4. Click “Submit”
+
+You’ll now need to give the correct permissions to the group you created earlier.
+
+1. Click on the “Content” tab, then “Pages”. 
+2. Fill out the form:
+- Access Settings
+- Check “This folder and all existing items within”.
+- Assign access to the group created earlier. – Set “Toolbar” to “CSS Strict”.
+- Set “Template Group” to “Club Editors”.
+- Directory Variables
+- Click the “New Property” button.
+- On the second line, first box, fill in the path of the folder you
+created (e.g., clubname). In the second box, put the actual club name (e.g., Club Name).
+
+Finally, you’ll need to set up the PDF and image folders:
+1. Click on the “Content” tab, then “Pages”
+2. Select the appropriate club by selecting the name of club in blue
+3. Click on the “New” button
+4. Click the “New Folder” button
+5. Fill out the form:
+- Name the folder PDF.
+- Leave all the boxes checked.
+6. Click “Create”
+7. Repeat steps 1-6 for the Images folder
