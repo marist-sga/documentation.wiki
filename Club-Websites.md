@@ -1,6 +1,6 @@
 # OmniUpdate
 
-OmniUpdate is the content management system for the club websites. It is a pretty horrible application, and it's difficult to navigate and manage. There have been rumors that it'll be replaced, but some palms need to be greased first, so who knows when it'll happen.
+OmniUpdate is the content management system for the club websites. It is a pretty horrible application, and it's difficult to navigate and manage. It will be getting replaced soon. We are not sure how soon but a good person to ask in IT would be [Antoni Sousa](mailto:antoni.sousa@marist.edu).
 
 _Note: You'll need to either be on the Marist network or logged in with the VPN client to access OmniUpdate._
 
