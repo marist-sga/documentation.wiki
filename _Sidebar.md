@@ -41,9 +41,9 @@
 * Future Plans
     - [[SGA Website Improvements]]
     - [[ClubDash Improvements]]
+    - [[Elections Changes]]
     - [[CollegiateLink]]
-    - [[Club Websites]]
-    - [[Elections]]
+    - [[ContentTools]]
     - [[Cleanup]]
     - [[API]]
    
