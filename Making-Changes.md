@@ -19,12 +19,16 @@
 > `$ cd sga-website`
 5. Check the status
 > `git status`
-6. If you have a new release branch then check out the branch
-> `git checkout -b release-branch-name`
-7. In both cases pull from the current release branch
+6. If you have a new release branch then check out the development branch
+> `git checkout development`
+7. Update it
+> `git pull origin development`
+8. Switch to your release branch
+> `git checkout -b release-branch`
+9. Pull from the branch
 > `git pull origin current-release-branch`
-8. Depending on the changes you may need to run a 
+10. Depending on the changes you may need to run a 
 > `composer update`
-9. After doing these changes on [staging](sga.staging.it.marist.edu) do a quick test then repeat the same steps in production
-> `cd /data/sga_webpapps/htdocs/` 
+11. After doing these changes on [staging](sga.staging.it.marist.edu) do a quick test then repeat the same steps in production
+> `cd /data/sga_webpapps/htdocs/` instead of `/data/sga_webapps/test/`
  
