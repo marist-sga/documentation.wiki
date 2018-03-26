@@ -4,4 +4,4 @@ You'll need to give them all the candidates running and the position they are ru
 
 For the bios we'll host those pages ourselves. Usually at `/candidates` so you'll need to get the pictures and bios from the elections commissioner. Usually the president and CCO will review them. 
 
-On announcement night we will usually have a page for the winners. Right before they are announced we'll update the database so when the name goes out we'll refresh the page and the winner will show. Its a nice little way to promote the website and announce the winners. 
+On announcement night we will have a page for the winners. Right before they are announced we'll update the database so when the name goes out we'll refresh the page and the winner will show. Its a nice little way to promote the website and announce the winners. 
