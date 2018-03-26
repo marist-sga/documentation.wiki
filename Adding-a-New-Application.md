@@ -1,0 +1,1 @@
+This is for setting up a new Laravel application on our servers. This process can suck a lot so thats why this is here. 
