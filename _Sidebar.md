@@ -40,7 +40,7 @@
     - [[Internal Contacts]]
     - [[External Contacts]]
 * Future Plans
-    - [[Web Application Improvements]]
+    - [[Web Apps Improvements]]
     - [[Elections Changes]]
     - [[CollegiateLink]]
     - [[ContentTools]]
