@@ -31,6 +31,8 @@ OmniUpdate User Information
 - Uncheck “Create Group”
 - Click “Submit”.
 
+4. Lastly you'll have to add them to a group. The group usually has the same name as the club so add them to the group of which club they're in and remove the person/people that were already in there. 
+
 Additionally you can allow them to edit the source code. Only do this if they requested it and know what they're doing. 
 
 ### Modifying/deleting webmasters
