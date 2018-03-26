@@ -8,7 +8,7 @@
 
 - Systems Administrators
   - [Joseph Augulis](mailto:joseph.augulis@marist.edu)
-  - [Duane Beyer](mailto:duane.beyer@marist.edu). 
+  - [Duane Beyer](mailto:duane.beyer@marist.edu)
 
 - Joe and Duane are my boys (Franks). Probably my favorite people I have worked with in IT. Any server issue that we have go to them they can help. 
 
