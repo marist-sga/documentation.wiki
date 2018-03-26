@@ -20,6 +20,7 @@
 * Designers
     - [[Designer Guide]]
 * Web Applications
+    - [[Adding a New Application]]
     - [[Managing Access]]
     - [[Parking Appeals]]
     - [[Ticket Service]]
