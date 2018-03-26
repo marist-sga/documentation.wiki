@@ -40,8 +40,7 @@
     - [[Internal Contacts]]
     - [[External Contacts]]
 * Future Plans
-    - [[SGA Website Improvements]]
-    - [[ClubDash Improvements]]
+    - [[Web Application Improvements]]
     - [[Elections Changes]]
     - [[CollegiateLink]]
     - [[ContentTools]]
