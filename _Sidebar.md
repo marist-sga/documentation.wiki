@@ -28,7 +28,7 @@
     - [[Elections]]
     - [[ClubDash]]
     - [[Red Rant]]
-* Making Changes
+* [[Making Changes]]
 * Infrastructure
     - [[Server Guide]]
     - [[Database]]
