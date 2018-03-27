@@ -1,0 +1,1 @@
+CollegiateLink is a club management system that would replace [[ClubDash]], [[Club Websites]], and potentially [[Ticket Service]]. Its developed and supported by a third party vendor called Campus Labs. There is a very long story to what happened. All the information is [here](https://drive.google.com/drive/folders/0B0Y3OoVGWQmvU1hfaGxzbWlyMVU).
