@@ -11,7 +11,6 @@
     - [[Pull Request Template]]
     - [[Laravel Conventions]]
     - [[Workflow with Git]]
-    - [[Developer Guide]]
     - [Chrome Tools](https://developer.chrome.com/devtools)
     - [[Setup Guide]]
     - [[Style Guide]]
