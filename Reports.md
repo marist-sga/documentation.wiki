@@ -1,0 +1,34 @@
+## Priority Point and rosters reports
+Every semester, Student Life will need the club rosters and Priority Point reports. To get this information, you’ll need to fetch the spreadsheets from the server.
+
+> `$ scp -r USERNAME@sga.marist.edu:/data/sga_webapps/htdocs/clubdash/app/storage/prioritypoints/SEMESTER/* reports/`
+
+Of course, you’ll need to replace USERNAME and SEMESTER with your Marist username (k account) and the current semester (e.g., F2017 for the Fall of 2017).
+
+Additionally you could use something like CyberDuck to SFTP onto the server and navigate to that directory to get the reports. 
+
+## Event evaluation data
+Student Life will also request event evaluation data in a format accessible by Microsoft Excel. You’ll need to log into phpMyAdmin (see its section for log in details). Change to the SQL tab, and run the following query:
+
+```sql
+SELECT clubs.name AS ClubName, events.eventTitle, events. meetingDate, eventEvaluations. *
+FROM eventEvaluations
+JOIN  events  ON eventEvaluations.eventID = events.id JOIN clubs ON events.clubID = clubs.clubID
+ORDER BY clubs.name;
+```
+
+Export this data as CSV (not MS Excel) delimited by a comma (,) and with headers on.
+
+## Officer login statistics
+Student Life will also want to know how much an o cer logged in and when they logged in. Run this query in phpMyAdmin:
+
+```sql
+SELECT officers.clubID, clubs.name, 100 * SUM(CASE WHEN officers.lastLogin IS NULL THEN 1
+ELSE 0 END ) / COUNT( officers.cwid ) AS pctOfficersNeverLoggedIn ,
+SUM(CASE WHEN officers.lastLogin IS NULL THEN 1 ELSE 0
+END ) AS numNeverLoggedIn, COUNT( officers.cwid ) AS countOfficers 
+FROM officers
+JOIN clubs ON officers.clubID = clubs.clubID GROUP BY officers.clubID;
+```
+
+Export it the same way as the Priority Point and Roster reports (CSV, comma-delimited, with headers).
