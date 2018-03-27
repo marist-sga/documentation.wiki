@@ -69,3 +69,29 @@ Finally, you’ll need to set up the PDF and image folders:
 - Leave all the boxes checked.
 6. Click “Create”
 7. Repeat steps 1-6 for the Images folder
+
+## Custom Websites
+Sometimes clubs will want to create their own websites. We don't have any restrictions on this because we aren't Communists.
+
+Follow these steps to help get them setup:
+1. Create a repository under the marist-sga organization and add them as collaborators. You technically don't have to make this private so its up to the current CIO
+2. Get their most updated codebase in there
+3. Hop on (ssh) the server (dev first) if you don't know how to do that see [[Server Guide]]
+4. In the `/data/sga_webapps/htdocs/` do a git clone 
+5. Run `sudo vi /etc/apache2/vhosts.d/lxsga.conf`
+6. Add this to the file:
+
+In this example the website would be called foo
+
+```Apache
+Alias /foo /data/sga_webapps/htdocs/foo 
+<Directory "/data/sga_webapps/htdocs/foo/">
+    Options Includes FollowSymlinks Multiviews AllowOverride All
+    Order allow,deny
+    Allow from all
+</Directory>
+```
+
+7. Now anytime they want changes they'll make them and you can just run a `git pull origin master`
+
+We'd like to eventually get them access for them to update on the server themselves but we haven't gotten to that point yet. 
