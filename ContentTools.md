@@ -1,1 +1,1 @@
-[ContentTools](http://getcontenttools.com/) is a content editor that would replace our current Club Website system (OUCampus). 
+[ContentTools](http://getcontenttools.com/) is a content editor that would replace our current Club Website system (OUCampus). Checkout our [future plan presentation](https://docs.google.com/presentation/d/1y58iirJE1gd5AqZLUu6zbHPSbrH1B35_aeUyTYdfWv8/edit#slide=id.g29b358db7c_0_10) to learn more. 
