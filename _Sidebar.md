@@ -3,7 +3,9 @@
     - [[User Stories]]
     - [[Architecture]]
     - [[Meetings]]
-* [[CIO Responsibilities]]
+* CIO
+    - [[Responsibilities]]
+    - [[Reports]]
 * [[Words of Wisdom]]
 * Developers
     - [[Pull Request Template]]
