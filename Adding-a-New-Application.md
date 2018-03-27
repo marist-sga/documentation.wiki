@@ -10,7 +10,7 @@ For this you should start `ssh` on our server in the `data/sga_webapps/htdocs` f
 2. `ls` to make sure the application folder was added
 3. `cd` into that folder so if it was `sga-website` you'll run `cd sga-website`
 4. Run a `composer update` now I can guarantee you'll get a permissions error for the `composer.lock` file. To get rid of this run `sudo chmod 777 composer.lock` and run a `composer update` again
-5. Depending on your db setup (I hope you used migrations) you can run `php artisan migrate` to create all the tables (make sure your database is created first). Checkout [[Database Guide]] if you don't know what the hell our database is
+5. Depending on your db setup (I hope you used migrations) you can run `php artisan migrate` to create all the tables (make sure your database is created first). Checkout [[Database]] guide if you don't know what the hell our database is
 6. If you're a Laravel God (like Frank Siderio) you also have seeders so run `php artisan db:seed`
 7. Okay if you've made it this far congrats!
 8. Create the `.env` file by running `sudo vi .env`
