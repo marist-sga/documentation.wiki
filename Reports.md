@@ -1,7 +1,7 @@
 ## Priority Point and rosters reports
 Every semester, Student Life will need the club rosters and Priority Point reports. To get this information, you’ll need to fetch the spreadsheets from the server.
 
-> `$ scp -r USERNAME@sga.marist.edu:/data/sga_webapps/htdocs/clubdash/app/storage/prioritypoints/SEMESTER/* reports/`
+`$ scp -r USERNAME@sga.marist.edu:/data/sga_webapps/htdocs/clubdash/app/storage/prioritypoints/SEMESTER/* reports/`
 
 Of course, you’ll need to replace USERNAME and SEMESTER with your Marist username (k account) and the current semester (e.g., F2017 for the Fall of 2017).
 
