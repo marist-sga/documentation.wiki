@@ -22,7 +22,7 @@ ORDER BY clubs.name;
 Export this data as CSV (not MS Excel) delimited by a comma (,) and with headers on.
 
 ## Officer login statistics
-Student Life will also want to know how much an o cer logged in and when they logged in. Run this query in phpMyAdmin:
+Student Life will also want to know how much an officer logged in and when they logged in. Run this query in phpMyAdmin:
 
 ```sql
 SELECT officers.clubID, clubs.name, 100 * SUM(CASE WHEN officers.lastLogin IS NULL THEN 1
