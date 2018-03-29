@@ -1,0 +1,1 @@
+Down the line we wanted to create an API. The API would serve as the single point of truth for any interaction with our database. It would be one codebase for any insert,update,delete,select with our database for all our applications. Check out the [presentation](https://docs.google.com/presentation/d/1y58iirJE1gd5AqZLUu6zbHPSbrH1B35_aeUyTYdfWv8/edit).
