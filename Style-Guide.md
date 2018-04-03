@@ -16,7 +16,7 @@ We use (all languages):
     // don't want color change on these pages
     if(location != "index.html") {
       // changes color on the nav bar depending which screen you are on
-      var page = document.getElementById("page");
+      const page = document.getElementById("page");
       if(page !== null) {
         $(page.content).css({"color": "#535353"});
       }
