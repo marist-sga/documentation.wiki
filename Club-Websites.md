@@ -31,6 +31,8 @@ OmniUpdate User Information
 
 Additionally you can allow them to edit the source code. Only do this if they requested it and know what they're doing. 
 
+_NOTE: Its good to go to content -> pages -> click the house icon and search for the club you just created the webmaster for. Once you do that check if any pages or files are locked and unlock them. If any files are locked the new webmaster won't be able to edit them_
+
 ### Modifying/deleting webmasters
 Click on the “Setup” tab, then “Users”. You can edit or delete each row/user.
 
