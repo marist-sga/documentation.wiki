@@ -24,7 +24,7 @@
 7. Update it
 > `git pull origin development`
 8. Switch to your release branch
-> `git checkout -b release-branch`
+> `git checkout -b current-release-branch`
 9. Pull from the branch
 > `git pull origin current-release-branch`
 10. Depending on the changes you may need to run a 
