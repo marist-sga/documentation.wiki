@@ -8,7 +8,7 @@ _Note: You'll need to either be on the Marist network or logged in with the VPN 
 
 ### Adding New Webmasters
 
-_Note: Please only allow one webmaster per club. Allowing multiple web- masters causes content conflict issues that are a pain to resolve._
+_Note: Please only allow one webmaster per club. Allowing multiple webmasters causes content conflict issues that are a pain to resolve._
 
 1. Collect the CWID of the User you are adding.
 2. Go to the [Users](https://cms.is.marist.edu/10/#oucampus/Clubs/Clubs/setup/users) page.
