@@ -26,7 +26,8 @@ Alias /test /data/sga_webapps/htdocs/sga-website/public
     Allow from all
  </Directory>
 ```
-For any Laravel application you'll need to set the path in the `/public` folder
+What this is saying is when you visit `/test` it will run the index file in `/data/sga_webapps/htdocs/sga-website/public`
+For any Laravel application you'll need to set the path in the `/public` folder because the `index.php` file is in that directory.
 
 13. In this example navigate to `/test` and see if you get errors (you probably will)
 14. You will have to give permissions to the `/storage` and `/bootstrap` folders
