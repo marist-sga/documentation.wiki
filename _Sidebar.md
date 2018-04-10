@@ -6,6 +6,7 @@
 * CIO
     - [[Responsibilities]]
     - [[Reports]]
+    - [[Club Emails]]
 * [[Words of Wisdom]]
 * Developers
     - [[Pull Request Template]]
