@@ -1,10 +1,10 @@
 # Setting up a new Laravel application on our servers
 
-Prerequisites for this:
-- You can `ssh` onto the server. Checkout [[Server Guide]]
+Prerequisites:
+- How to `ssh` onto the server. Checkout [[Server Guide]]
 - On the server we have: Composer, MySQL, Apache2, PHP7 installed
 
-For this you should start `ssh` on our server in the `data/sga_webapps/htdocs` folder (usually). Here. we. go.
+First, `ssh` on our server in the `data/sga_webapps/htdocs` folder. Here. we. go.
 
 1. `git clone` the repository of the application you want to add 
 2. `ls` to make sure the application folder was added
