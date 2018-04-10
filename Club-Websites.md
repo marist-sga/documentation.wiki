@@ -76,7 +76,7 @@ Sometimes clubs will want to create their own websites. We don't have any restri
 If you ever need to check if a custom website is already created there are a few ways to do that:
 1. In the [Marist SGA](https://github.com/marist-sga) GitHub organization you can search for the name of the club
 2. You can check on our production server as well. In the `/data/sga_webapps/` folder
-3. Also you could login to mysql as root user on the server (see [[Database]] guide) and run `show database;` to look at all of the databases
+3. Also you could login to mysql as root user on the server (see [[Database]] guide) and run `show databases;` to look at all of the databases
 
 Follow these steps to help get them setup:
 1. Create a repository under the marist-sga organization and add them as collaborators. You technically don't have to make this private so its up to the current CIO
