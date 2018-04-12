@@ -5,8 +5,9 @@
     - [[Meetings]]
 * CIO
     - [[Responsibilities]]
-    - [[Reports]]
     - [[Club Emails]]
+    - [[Time Frames]]
+    - [[Reports]]
 * [[Words of Wisdom]]
 * Developers
     - [[Pull Request Template]]
