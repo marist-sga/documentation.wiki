@@ -5,8 +5,8 @@
     - [[Meetings]]
 * CIO
     - [[Responsibilities]]
-    - [[Club Emails]]
     - [[Time Frames]]
+    - [[Club Emails]]
     - [[Reports]]
 * [[Words of Wisdom]]
 * Developers
