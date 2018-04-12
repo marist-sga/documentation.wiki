@@ -2,10 +2,8 @@
   - [[ClubDash]]
   - OUCampus ([[Club Websites]])
   - [[Ticket Service]]
-  - Help Desk (Deprecated)
   - [[Parking Appeals]]
-  - ATM Fees (Deprecated)
-  - SPC Survey (Deprecated)
+  - [[SGA Website]]
 - Immediately after Speech Night, contact web services with a list of candidates and their desired positions so the election can be set up
 
 ***
