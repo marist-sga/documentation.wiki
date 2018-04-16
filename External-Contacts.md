@@ -4,7 +4,7 @@
   - [Antoni Sousa](mailto:antoni.sousa@marist.edu). He reports directly to Bill Thirsk who is the CIO of the school so Antoni is a bit higher up. He works on things like iLearn, My Marist, and the website. 
 
 - Manager of Web Services
-  - [Ashley Anderson](mailto:ashley.anderson@marist.edu). Ashley reports directly to Antoni so a bit lower level than him. She'll help set up things like the elections for us or if we wanted a Mach form on the Marist website she can set that up for us as well. 
+  - [Ashley Anderson](mailto:Ashley.anderson1@marist.edu). Ashley reports directly to Antoni so a bit lower level than him. She'll help set up things like the elections for us or if we wanted a Mach form on the Marist website she can set that up for us as well. 
 
 - Systems Administrators
   - [Joseph Augulis](mailto:joseph.augulis@marist.edu)
