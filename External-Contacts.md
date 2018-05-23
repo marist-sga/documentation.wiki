@@ -7,8 +7,8 @@
   - [Ashley Anderson](mailto:Ashley.anderson1@marist.edu). Ashley reports directly to Antoni so a bit lower level than him. She'll help set up things like the elections for us or if we wanted a Mach form on the Marist website she can set that up for us as well. 
 
 - Systems Administrators
-  - [Joseph Augulis](mailto:joseph.augulis@marist.edu)
-  - [Duane Beyer](mailto:duane.beyer@marist.edu)
+  - Joseph Augulis - joseph.augulis@marist.edu
+  - Duane Beyer - duane.beyer@marist.edu
 
 - Joe and Duane are my boys (Franks). Probably my favorite people I have worked with in IT. Any server issue that we have go to them they can help. 
 
