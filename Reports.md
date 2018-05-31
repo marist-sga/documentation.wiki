@@ -15,7 +15,9 @@ Student Life will also request event evaluation data in a format accessible by M
 ```sql
 SELECT clubs.name AS ClubName, events.eventTitle, events. meetingDate, eventEvaluations. *
 FROM eventEvaluations
-JOIN  events  ON eventEvaluations.eventID = events.id JOIN clubs ON events.clubID = clubs.clubID
+JOIN  events  ON eventEvaluations.eventID = events.id 
+JOIN clubs ON events.clubID = clubs.clubID
+WHERE events.academicYear = <YEAR> AND events.academicSemester = <"S"pring or "F"all>
 ORDER BY clubs.name;
 ```
 
