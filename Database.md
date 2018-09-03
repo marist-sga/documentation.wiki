@@ -11,3 +11,17 @@ Additionally you can get into the database through the command line.
 1. SSH onto the server (see [[Server Guide]])
 2. Get into the DB
 > `mysql -u USERNAME -p` and enter in the password
+
+## Starting, stopping, and status
+
+Status of the mysql server
+> sudo systemctl status mysql
+
+Restart the db server
+> sudo systemctl restart mysql
+
+Stop the db server
+> sudo systemctl stop mysql
+
+Start the db server
+> sudo systemctl start mysql
