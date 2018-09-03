@@ -15,13 +15,13 @@ Additionally you can get into the database through the command line.
 ## Starting, stopping, and status
 
 Status of the mysql server
-> sudo systemctl status mysql
+    sudo systemctl status mysql
 
 Restart the db server
-> sudo systemctl restart mysql
+    sudo systemctl restart mysql
 
 Stop the db server
-> sudo systemctl stop mysql
+    sudo systemctl stop mysql
 
 Start the db server
-> sudo systemctl start mysql
+    sudo systemctl start mysql
