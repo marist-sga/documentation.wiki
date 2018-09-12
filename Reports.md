@@ -36,3 +36,15 @@ JOIN clubs ON officers.clubID = clubs.clubID GROUP BY officers.clubID;
 ```
 
 Export it the same way as the Priority Point and Roster reports (CSV, comma-delimited, with headers).
+
+## Allocations for Events for a given club
+
+```sql
+SELECT * FROM `allocationEvents`
+INNER JOIN `allocationLineItems`
+ON allocationEvents.id = allocationLineItems.eventID
+INNER JOIN `clubs`
+ON clubs.clubID = allocationEvents.clubID
+WHERE clubs.name = <club name from club table name column>
+AND allocationEvents.allocationTerm = <SemesterYear, e.g. F2017 or S2018> 
+```
