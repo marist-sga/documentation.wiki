@@ -52,5 +52,11 @@ AND allocationEvents.allocationTerm = <SemesterYear, e.g. F2017 or S2018>
 ## Club Officer Contacts
 
 ```sql
-SELECT fName, lName, email, cwid, positions.positionName, positions.abbr, clubs.name FROM clubs INNER JOIN officers USING (clubID) INNER JOIN positions ON (officers.position_id = positions.positionID) INNER JOIN students USING (cwid) WHERE clubs.active = 1 ORDER BY name ASC
+SELECT fName, lName, email, cwid, positions.positionName, positions.abbr, clubs.name as "club"
+FROM clubs
+INNER JOIN officers USING (clubID) 
+INNER JOIN positions ON (officers.position_id = positions.positionID) 
+INNER JOIN students USING (cwid)
+WHERE clubs.active = 1
+ORDER BY name ASC
 ```
