@@ -4,6 +4,7 @@
   - [[Ticket Service]]
   - [[Parking Appeals]]
   - [[SGA Website]]
+  - [[SGA Voting]]
 - Immediately after Speech Night, contact web services with a list of candidates and their desired positions so the election can be set up
 
 ***
