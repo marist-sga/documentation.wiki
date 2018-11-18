@@ -3,6 +3,9 @@
 - Director of Web and Innovation
   - [Antoni Sousa](mailto:antoni.sousa@marist.edu). He reports directly to Bill Thirsk who is the CIO of the school so Antoni is a bit higher up. He works on things like iLearn, My Marist, and the website. 
 
+- Web Developer for Marist IT
+  - [Andrew Jordan](mailto:andrew.jordan@marist.edu). He's a developer for Marist IT under Antoni. He's pretty helpful for most general technical questions. He also dealt with Election in F2018 (after the constitution change). 
+
 - Manager of Web Services
   - [Ashley Anderson](mailto:Ashley.anderson1@marist.edu). Ashley reports directly to Antoni so a bit lower level than him. She'll help set up things like the elections for us or if we wanted a Mach form on the Marist website she can set that up for us as well. 
 
