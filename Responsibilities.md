@@ -5,7 +5,6 @@
   - [[Parking Appeals]]
   - [[SGA Website]]
   - [[SGA Voting]]
-- Immediately after Speech Night, contact web services with a list of candidates and their desired positions so the election can be set up
 
 ***
 
@@ -18,7 +17,7 @@ Article II, Section 6 of the [Constitution](https://github.com/marist-sga/docume
 > 3. Shall report directly to the Student Body President.
 > 4. Shall oversee that all clubs and organizations adhere fully to the club website rules and regulations of the Student Government Association.
 > 5. Shall chair and administer all meetings of the Information Technology Council.
-> 6. Shall keep a minimum of six posted office hours a week.
+> 6. Shall keep a minimum of four posted office hours a week.
 
 
 ### Bylaws
