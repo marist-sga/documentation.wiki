@@ -1,3 +1,1 @@
-Currently IT hosts elections and their website as we all know doesn't look the best. We wanted to get back hosting the elections ourselves but administration doesn't want us to. The [old elections app](https://github.com/marist-sga/elections) looked great and worked well but there was a vulnerability that allowed alumni to vote. 
-
-We wanted to try and redesign ITs elections system so it looked like the user was on our website. We sent IT this design 3 weeks in advance but that was not enough time. They are going to need 2 months in advance to do it. If we can get that new design that would really help because a lot of people go on and vote and its also a way for us to engage more users. 
+Take a look at [[SGA Voting]] and go to the repo at the bottom, and find the `Future Features` at the bottom of the `readme.md`.
