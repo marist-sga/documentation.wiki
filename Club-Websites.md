@@ -1,3 +1,14 @@
+# Intro
+
+You're lucky enough to be a part of a transition period for club websites. There are two main club website platforms in play right now:
+
+1. OmniUpdate (old)
+2. LifeRay (new)
+
+OmniUpdate is the old club website platform. It's confusing and doesn't look very nice. It's difficult to use, and permissions require manually entering in webmasters.
+
+LifeRay is a big unknown. Please consult Marist IT for the documents concerning how to use it.
+
 # OmniUpdate
 
 ## [Link: clubs.marist.edu]()
