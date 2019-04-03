@@ -22,7 +22,7 @@ Make a board report for the Student Body President and Vice President. It usuall
 
 There's an SGA meeting every Wednesday at 11am. You'll need to attend and talk about what you've done over the past week and what you'll do in the coming week.
 
-You are required to hold six office hours per week. You can delegate two of these hours to your deputy. You'll need to be in the SGA office for that number of hours per week.  
+You are required to hold four office hours per week. You can delegate two of these hours to your deputy. You'll need to be in the SGA office for that number of hours per week.  
 
 # Daily
 
