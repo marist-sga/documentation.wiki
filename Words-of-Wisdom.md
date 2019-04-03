@@ -12,6 +12,6 @@ The CIO position is an extremely vital to SGA. There is so much to do it can be 
 _Frank Siderio_<br>
 Chief Information Officer, 2016-2018
 
-`O(people)` is the slowest time complexity.
+`O(people)` is the slowest time complexity.<br>
 _Tom Magnusson_<br>
 Chief Information Officer, 2018-2019
