@@ -30,7 +30,6 @@
     - [[Club Websites]]
     - [[SGA Website]]
     - [[SGA Voting]]
-    - [[Elections]]
     - [[ClubDash]]
     - [[Red Rant]]
 * [[Making Changes]]
