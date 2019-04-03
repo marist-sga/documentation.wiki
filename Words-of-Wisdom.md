@@ -11,3 +11,7 @@ Chief Information Officer, 2016-2018
 The CIO position is an extremely vital to SGA. There is so much to do it can be overwhelming. Heres how you can handle it. Step 0 - relax. Step 1 - Prioritize and plan: analyze what will be the most important for STUDENTS and prioritize those things first. Step 3 - Leverage your resources: Utilize the IT Council, delegate, work with the cabinet and administration to understand effectively what you're doing and how to do it. If you can do this you will be successful.<br>
 _Frank Siderio_<br>
 Chief Information Officer, 2016-2018
+
+O(people) is the slowest time complexity.
+_Tom Magnusson_<br>
+Chief Information Officer, 2018-2019
