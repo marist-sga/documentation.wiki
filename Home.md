@@ -6,11 +6,3 @@ The Marist Information Technology Council (IT Council) is responsible for creati
 This wiki acts as documentation for both the website and the processes we use to manage it. We cover technical topics like HTML5, CSS3 and JavaScript tips, as well as development advice and best practices, such as our version control process and issue assignment.
 
 Our focus is **learning**, and we sacrifice superior-looking products for well-made, simple products that are made the right way. Often times, learning the best way to do something yields the best results.
-
-If you're a... | Check out...
---------------| ------------
-New Developer | [Developer Guide]()
-Bored Developer | [Tips and Tricks]()
-New Designer | [Designer Guide]()
-Database Admin | [Database Guide]()
-
