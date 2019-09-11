@@ -63,7 +63,7 @@ ORDER BY name ASC
 
 ## Club Officer Contacts (For Michele)
 ```sql
-SELECT fName, lName, clubs.name as "club", positions.positionName 
+SELECT fName, lName, email, cwid, positions.positionName, positions.abbr, clubs.name as "club" 
 FROM clubs INNER JOIN officers USING (clubID) 
 INNER JOIN positions ON (officers.position_id = positions.positionID)  
 INNER JOIN students USING (cwid) WHERE clubs.active = 1 ORDER BY name ASC 
