@@ -1,3 +1,5 @@
+For `sga_site`, use [that repository's documentation](https://github.com/marist-sga/sga-website/wiki/Setup-Guide)
+
 ## 1. Install XAMPP or MAMP or something like it
 NOTE: Make sure the local Apache server and MySql db are running properly before you start.
 
