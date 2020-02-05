@@ -61,11 +61,18 @@ WHERE clubs.active = 1
 ORDER BY name ASC
 ```
 
-## Club Officer Contacts (For Michele)
-```sql
-SELECT fName, lName, email, cwid, positions.positionName, positions.abbr, clubs.name as "club" 
-FROM clubs INNER JOIN officers USING (clubID) 
-INNER JOIN positions ON (officers.position_id = positions.positionID)  
-INNER JOIN students USING (cwid) WHERE clubs.active = 1 ORDER BY name ASC 
-INTO OUTFILE "/tmp/2019_officer_contact.csv" FIELDS ENCLOSED BY '"' TERMINATED BY ';' ESCAPED BY '"' LINES TERMINATED BY '\n';
+# Club attendance
+This is what I (William Kluge) would use to get the attendance reports for Computer Society's priority points.
+Obviously, change the academic year, semester, and club ID to match whatever you're searching for.
+```
+SELECT DISTINCT students.cwid, students.lName, students.fName, COUNT(students.cwid)
+FROM `students` 
+INNER JOIN attendance 
+ON students.cwid = attendance.cwid
+INNER JOIN events 
+ON attendance.eventID = events.id 
+AND events.academicYear = 2019 
+AND events.academicSemester = 'S' 
+AND clubID = 'CL025' 
+GROUP BY cwid ORDER BY COUNT(students.cwid) DESC;
 ```
