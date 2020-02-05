@@ -64,7 +64,7 @@ ORDER BY name ASC
 # Club attendance
 This is what I (William Kluge) would use to get the attendance reports for Computer Society's priority points.
 Obviously, change the academic year, semester, and club ID to match whatever you're searching for.
-```
+```sql
 SELECT DISTINCT students.cwid, students.lName, students.fName, COUNT(students.cwid)
 FROM `students` 
 INNER JOIN attendance 
