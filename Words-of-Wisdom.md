@@ -16,6 +16,6 @@ Chief Information Officer, 2016-2018
 _Tom Magnusson_<br>
 Chief Information Officer, 2018-2019
 
-0 people is the slower. Train your successors, learn from your mentors, and take advantage of the knowledge around you.<br>
+0 people is slower. Train your successors, learn from your mentors, and take advantage of the knowledge around you.<br>
 _William Kluge_<br>
 Chief Information Officer, 2019
